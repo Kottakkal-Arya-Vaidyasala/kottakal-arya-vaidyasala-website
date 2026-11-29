@@ -5,6 +5,29 @@ import { notFound } from "next/navigation";
 import Container from "@/components/common/Container";
 import { Calendar, Clock, ArrowLeft } from "lucide-react";
 import { blogPosts } from "@/data/blog";
+import { pageMetadata } from "../../metadata";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const post = blogPosts.find((p) => p.slug === slug);
+  if (!post) return {};
+  const description =
+    post.excerpt.length > 155
+      ? post.excerpt.slice(0, 152).replace(/\s+\S*$/, "") + "..."
+      : post.excerpt;
+  return pageMetadata({
+    // Keep titles within ~60 characters so Google doesn't truncate them
+    title:
+      post.title.length <= 44 ? `${post.title} | Kottakkal AVS` : post.title,
+    description,
+    path: `/blog/${post.slug}`,
+    type: "article",
+  });
+}
 
 /**
  * ═══════════════════════════════════════════════════
@@ -37,7 +60,7 @@ export default async function BlogPostPage({
       <section className="relative h-[50vh] min-h-[400px] w-full">
         <Image
           src={post.imagePath}
-          alt={`${post.title} - Ayurvedic Wellness Blog Kottakkal Dubai`}
+          alt={`${post.title} - Ayurvedic Wellness Blog Kottakkal Abu Dhabi`}
           fill
           className="object-cover"
           priority

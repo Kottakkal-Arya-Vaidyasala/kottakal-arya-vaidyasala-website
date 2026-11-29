@@ -67,7 +67,7 @@ export default function OurTreatmentsPage() {
             >
               <Image
                 src={activeTreatment.imagePath}
-                alt={`${activeTreatment.title} - Authentic Ayurvedic Treatment in Dubai`}
+                alt={`${activeTreatment.title} - Authentic Ayurvedic Treatment in Abu Dhabi`}
                 fill
                 className="relative z-10 scale-110 object-cover object-center blur-[2px] md:scale-105 lg:scale-100"
                 priority
@@ -153,7 +153,7 @@ export default function OurTreatmentsPage() {
                   <div className="relative h-60 w-full flex-1 overflow-hidden sm:h-64 lg:h-[280px]">
                     <Image
                       src={treatment.imagePath}
-                      alt={`${treatment.title} - Authentic Ayurvedic Treatment in Dubai`}
+                      alt={`${treatment.title} - Authentic Ayurvedic Treatment in Abu Dhabi`}
                       fill
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"

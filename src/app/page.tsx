@@ -6,6 +6,15 @@ import InsuranceMarquee from "@/sections/InsuranceMarquee";
 import FeaturedTreatments from "@/sections/FeaturedTreatments";
 import TestimonialsPreview from "@/sections/TestimonialsPreview";
 import ContactCTA from "@/sections/ContactCTA";
+import { pageMetadata } from "./metadata";
+
+export const metadata = pageMetadata({
+  title: "Kottakkal Ayurveda Abu Dhabi | Arya Vaidyasala, Al Danah",
+  description:
+    "Kottakkal Arya Vaidyasala: Kerala Ayurveda & homeopathy on Electra Street, Al Danah, Abu Dhabi. Insurance accepted. Book on WhatsApp.",
+  path: "/",
+});
+
 /**
  * ═══════════════════════════════════════════════════
  * Kottakkal Arya Vaidyasala — Homepage

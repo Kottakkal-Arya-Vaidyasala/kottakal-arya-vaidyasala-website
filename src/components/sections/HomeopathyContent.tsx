@@ -293,7 +293,7 @@ export default function HomeopathyContent() {
               <div className="bg-brand-primary/5 absolute inset-0 z-10 transition-colors duration-500 group-hover:bg-transparent" />
               <Image
                 src="/images/homeopathy/homeopathy-medicine.webp"
-                alt="Homeopathy Medicine - Ayurvedic Treatment in Dubai"
+                alt="Homeopathy Medicine - Ayurvedic Treatment in Abu Dhabi"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
                 sizes="(max-width: 1024px) 100vw, 50vw"

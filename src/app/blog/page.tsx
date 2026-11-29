@@ -41,7 +41,7 @@ export default function BlogPage() {
       <section className="relative flex h-[60vh] min-h-[500px] w-full items-center justify-center overflow-hidden bg-black text-white">
         <Image
           src="/images/blog/blog-page.webp"
-          alt="Ayurveda Health Blog and Wellness Journal Dubai"
+          alt="Ayurveda Health Blog and Wellness Journal Abu Dhabi"
           fill
           sizes="100vw"
           className="object-cover opacity-60"
@@ -79,7 +79,7 @@ export default function BlogPage() {
                 <div className="relative aspect-[4/3] h-full overflow-hidden lg:aspect-auto">
                   <Image
                     src={featuredPost.imagePath}
-                    alt={`${featuredPost.title} - Ayurvedic Wellness Blog Kottakkal Dubai`}
+                    alt={`${featuredPost.title} - Ayurvedic Wellness Blog Kottakkal Abu Dhabi`}
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
                     priority
@@ -141,7 +141,7 @@ export default function BlogPage() {
                     <div className="relative aspect-[4/3] overflow-hidden">
                       <Image
                         src={post.imagePath}
-                        alt={`${post.title} - Ayurvedic Wellness Blog Kottakkal Dubai`}
+                        alt={`${post.title} - Ayurvedic Wellness Blog Kottakkal Abu Dhabi`}
                         fill
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
                       />

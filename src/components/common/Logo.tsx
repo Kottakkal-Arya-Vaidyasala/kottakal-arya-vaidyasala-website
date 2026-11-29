@@ -150,7 +150,7 @@ export default function Logo({
             >
               <Image
                 src={getLogoSrc(light)}
-                alt="Kottakkal Arya Vaidyasala - Premier Ayurvedic Clinic in Dubai"
+                alt="Kottakkal Arya Vaidyasala - Premier Ayurvedic Clinic in Abu Dhabi"
                 width={dimensions.logo.w}
                 height={dimensions.logo.h}
                 className="h-full w-full object-contain"

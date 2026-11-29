@@ -58,7 +58,7 @@ export default function InsuranceMarquee() {
 
                 <img
                   src={`/images/insurance/${filename}`}
-                  alt={`${insuranceName} Health Insurance Network - Ayurvedic Clinic Dubai`}
+                  alt={`${insuranceName} Health Insurance Network - Ayurvedic Clinic Abu Dhabi`}
                   title={`${insuranceName} Insurance Covered Ayurvedic Treatments`}
                   className={`relative z-10 h-full w-full object-contain object-center opacity-70 mix-blend-multiply transition-all duration-500 group-hover:opacity-100 ${
                     filename.includes("msh")

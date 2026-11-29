@@ -8,6 +8,9 @@ import WhatsAppButton from "@/components/common/WhatsAppButton";
 
 import { defaultMetadata, localBusinessSchema } from "./metadata";
 
+/** Google Tag Manager container (managed by the SEO team). All Google tags go through GTM — do not add gtag/GA separately. */
+const GTM_ID = "GTM-T9VH483Z";
+
 /* ── Premium Typography Setup ─────────────────────── */
 
 /** Josefin Sans — elegant, geometric sans-serif for body text */
@@ -32,6 +35,16 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${josefinSans.variable} h-full antialiased`}>
       <head>
+        {/* Google Tag Manager */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','${GTM_ID}');`,
+          }}
+        />
         <link rel="icon" href="/favicon.png" type="image/png" />
         <link rel="shortcut icon" href="/favicon.png" type="image/png" />
         <link rel="apple-touch-icon" href="/favicon.png" />
@@ -40,6 +53,15 @@ export default function RootLayout({
         className="bg-background text-foreground flex min-h-full flex-col overflow-x-hidden"
         suppressHydrationWarning
       >
+        {/* Google Tag Manager (noscript) */}
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

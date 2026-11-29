@@ -403,7 +403,7 @@ export default function ServicesPage() {
       <section className="relative flex h-[60vh] min-h-[400px] w-full items-center justify-center overflow-hidden bg-black pt-16 text-white">
         <Image
           src="/images/hero/home-carousel2.webp"
-          alt="Authentic Ayurveda Services and Therapies in Dubai"
+          alt="Authentic Ayurveda Services and Therapies in Abu Dhabi"
           fill
           sizes="100vw"
           className="object-cover opacity-60"
@@ -648,7 +648,7 @@ export default function ServicesPage() {
                             <div className="relative h-48 w-full shrink-0 overflow-hidden">
                               <Image
                                 src={service.image}
-                                alt={`${service.title} - Authentic Ayurvedic Treatment in Dubai`}
+                                alt={`${service.title} - Authentic Ayurvedic Treatment in Abu Dhabi`}
                                 fill
                                 className={`object-cover transition-transform duration-700 group-hover:scale-105 ${
                                   service.id === "ayr-njavara"

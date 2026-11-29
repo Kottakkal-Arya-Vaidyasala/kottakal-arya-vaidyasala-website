@@ -84,7 +84,7 @@ export default function LuxuryExperience() {
               >
                 <Image
                   src={img.src}
-                  alt={`${img.alt} - Kottakkal Ayurveda Dubai`}
+                  alt={`${img.alt} - Kottakkal Ayurveda Abu Dhabi`}
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                   sizes="(max-width: 768px) 50vw, 25vw"

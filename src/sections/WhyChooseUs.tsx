@@ -25,7 +25,7 @@ export default function WhyChooseUs() {
             <div className="img-zoom gold-border-reveal group relative aspect-[4/5] w-full overflow-hidden rounded-2xl shadow-2xl sm:aspect-square lg:aspect-[4/5]">
               <Image
                 src="/images/about/pure-herbs.webp"
-                alt="Traditional Ayurvedic Herbs for Holistic Healing in Dubai"
+                alt="Traditional Ayurvedic Herbs for Holistic Healing in Abu Dhabi"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"

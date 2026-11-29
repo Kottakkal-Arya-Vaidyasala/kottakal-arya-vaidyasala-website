@@ -35,8 +35,8 @@ export default function PageHeader({
           src={bgImage}
           alt={
             typeof title === "string"
-              ? `${title} - Kottakkal Arya Vaidyasala Dubai`
-              : "Kottakkal Arya Vaidyasala Ayurvedic Center Dubai"
+              ? `${title} - Kottakkal Arya Vaidyasala Abu Dhabi`
+              : "Kottakkal Arya Vaidyasala Ayurvedic Center Abu Dhabi"
           }
           fill
           className="scale-105 object-cover object-center"

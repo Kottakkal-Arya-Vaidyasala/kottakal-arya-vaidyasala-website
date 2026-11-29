@@ -125,7 +125,7 @@ export default function ContactUsPage() {
         <div className="absolute inset-0">
           <Image
             src="/images/contact/contact-carousel.webp"
-            alt="Luxury Ayurvedic Clinic Reception - Kottakkal Arya Vaidyasala Dubai"
+            alt="Luxury Ayurvedic Clinic Reception - Kottakkal Arya Vaidyasala Abu Dhabi"
             fill
             className="object-cover object-top md:object-[center_20%]"
             priority

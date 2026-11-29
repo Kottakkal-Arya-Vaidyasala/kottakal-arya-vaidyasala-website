@@ -74,7 +74,7 @@ export default function AboutUsPage() {
         <div className="absolute inset-0 -top-[15%] h-[130%] w-full">
           <Image
             src="/images/hero/home-carousel3.webp"
-            alt="Authentic Ayurvedic Abhyangam Massage Treatment in Dubai"
+            alt="Authentic Ayurvedic Abhyangam Massage Treatment in Abu Dhabi"
             fill
             sizes="100vw"
             className="hero-parallax-img scale-105 object-cover"
@@ -123,7 +123,7 @@ export default function AboutUsPage() {
                   <div className="absolute inset-0 -top-[10%] h-[120%] w-full">
                     <Image
                       src="/images/hero/home-carousel1.webp"
-                      alt="Traditional Kerala Ayurveda Heritage in Dubai"
+                      alt="Traditional Kerala Ayurveda Heritage in Abu Dhabi"
                       fill
                       sizes="(max-width: 768px) 100vw, 50vw"
                       className="about-parallax-img object-cover transition-transform duration-1000 group-hover:scale-110"

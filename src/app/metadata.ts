@@ -109,9 +109,6 @@ export const defaultMetadata: Metadata = {
     apple: "/favicon.png",
   },
 
-  alternates: {
-    canonical: "/",
-  },
 
   /**
    * Open Graph — Controls the preview card on WhatsApp, Facebook,
@@ -122,7 +119,6 @@ export const defaultMetadata: Metadata = {
       "Kottakkal Arya Vaidyasala | Authentic Ayurveda & Homeopathy — Abu Dhabi, UAE",
     description:
       "Abu Dhabi's most trusted Ayurveda & Homeopathy centre. Expert Shirodhara, Abhyangam, Pizhichil, Elakizhi, Kizhi therapies & Homeopathy. Classical treatments, world-class care. Book now: +971 54 200 9935",
-    url: siteConfig.url,
     siteName: siteConfig.fullName,
     locale: "en_US",
     type: "website",
@@ -276,3 +272,39 @@ export const localBusinessSchema = {
     "Chronic Pain Management",
   ],
 };
+
+
+/**
+ * Per-page metadata: unique title, description, self-referencing
+ * canonical and og:url. Every route must use this so Google indexes
+ * each page on its own URL.
+ */
+export function pageMetadata({
+  title,
+  description,
+  path,
+  type = "website",
+}: {
+  title: string;
+  description: string;
+  path: string;
+  type?: "website" | "article";
+}): Metadata {
+  return {
+    title: { absolute: title },
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      ...defaultMetadata.openGraph,
+      title,
+      description,
+      url: path,
+      type,
+    },
+    twitter: {
+      ...defaultMetadata.twitter,
+      title,
+      description,
+    },
+  };
+}

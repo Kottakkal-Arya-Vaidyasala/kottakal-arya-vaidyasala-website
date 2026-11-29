@@ -1,0 +1,5 @@
+# Old URLs that were listed in the previous sitemap -> live pages (Cloudflare Pages)
+/about        /about-us        301
+/treatments   /our-treatments  301
+/contact      /contact-us      301
+/doctors      /about-us        301
