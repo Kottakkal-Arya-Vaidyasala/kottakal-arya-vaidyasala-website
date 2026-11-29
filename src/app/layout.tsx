@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Josefin_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -13,11 +13,16 @@ const GTM_ID = "GTM-T9VH483Z";
 
 /* ── Premium Typography Setup ─────────────────────── */
 
-/** Josefin Sans — elegant, geometric sans-serif for body text */
-const josefinSans = Josefin_Sans({
+/**
+ * Josefin Sans — self-hosted (variable font, weights 100–700, Latin subset).
+ * Loaded from the repo instead of Google Fonts so production builds never
+ * depend on fonts.googleapis.com being reachable (it broke Cloudflare builds).
+ * Licence: SIL Open Font License — see src/fonts/OFL-josefin-sans.txt
+ */
+const josefinSans = localFont({
+  src: "../fonts/josefin-sans-latin-wght-normal.woff2",
   variable: "--font-josefin",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: "100 700",
   display: "swap",
 });
 
