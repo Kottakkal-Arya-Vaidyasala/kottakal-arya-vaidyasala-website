@@ -9,7 +9,7 @@ import { Leaf, CheckCircle2 } from "lucide-react";
 
 export default function WhyChooseUs() {
   const highlights = [
-    "100% Organic Herbal Medicines",
+    "Traditional Herbal Medicines",
     "Certified Professional Therapists",
   ];
 
@@ -67,8 +67,8 @@ export default function WhyChooseUs() {
 
               <div className="mb-8 space-y-5 text-base leading-relaxed font-normal text-gray-800 md:text-lg">
                 <p>
-                  At <strong>Kottakkal Arya Vaidyasala</strong>, we provide the
-                  best Ayurvedic treatment in Abu Dhabi by combining the
+                  At <strong>Kottakkal Arya Vaidyasala</strong>, we provide
+                  classical Ayurvedic treatment in Abu Dhabi, combining the
                   timeless science of Ayurveda with modern clinical standards.
                   Our mission is to deliver safe, authentic, and personalized
                   Ayurvedic care that addresses the root cause of health

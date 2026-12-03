@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import SeoH1 from "@/components/common/SeoH1";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import Container from "@/components/common/Container";
@@ -413,14 +414,15 @@ export default function ServicesPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-70" />
 
         <Container className="relative z-10 text-center">
+          <SeoH1>Ayurvedic Wellness Programmes &amp; Packages</SeoH1>
           <AnimatedReveal direction="up" delay={100}>
-            <h1
+            <p
               style={{ textShadow: "0px 2px 6px rgba(0, 0, 0, 0.6)" }}
               className="font-heading mb-0 px-4 text-2xl leading-tight font-bold tracking-wide whitespace-normal text-white sm:text-3xl sm:whitespace-nowrap md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-6xl"
             >
               Heal naturally.{" "}
               <span className="text-brand-gold">Live fully.</span>
-            </h1>
+            </p>
           </AnimatedReveal>
           <AnimatedReveal direction="up" delay={200}>
             <p

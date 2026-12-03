@@ -99,12 +99,12 @@ export default async function BlogPostPage({
 
             <div className="mb-12 flex items-center gap-4 border-b border-gray-100 pb-8">
               <div className="bg-brand-primary/20 text-brand-primary font-heading flex h-12 w-12 items-center justify-center rounded-full text-xl font-bold">
-                {post.author.charAt(4)}{" "}
-                {/* Get first letter of author name assuming "Dr. X" */}
+                {post.author.replace(/^Dr\.\s*/, "").charAt(0)}{" "}
+                {/* First letter of the author name (skips a "Dr." prefix) */}
               </div>
               <div>
                 <p className="text-brand-dark font-bold">{post.author}</p>
-                <p className="text-sm text-gray-500">Ayurvedic Physician</p>
+                <p className="text-sm text-gray-500">Ayurveda &amp; Homeopathy, Al Danah, Abu Dhabi</p>
               </div>
             </div>
 

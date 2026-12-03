@@ -163,12 +163,12 @@ const whyHomeopathyPoints = [
     desc: "Treats the whole person — mind, body, and spirit — not just isolated symptoms.",
   },
   {
-    title: "100% Natural",
+    title: "Natural Remedies",
     desc: "Derived from natural plant, mineral, and animal sources, highly diluted for safety.",
   },
   {
-    title: "No Side Effects",
-    desc: "Gentle remedies with no toxicity, drug interactions, or organ damage.",
+    title: "Gentle Approach",
+    desc: "Highly diluted remedies, prescribed after a consultation with our doctor.",
   },
   {
     title: "Safe for All Ages",

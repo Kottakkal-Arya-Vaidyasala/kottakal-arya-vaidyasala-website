@@ -1,4 +1,5 @@
 import React from "react";
+import SeoH1 from "@/components/common/SeoH1";
 import Link from "next/link";
 import Image from "next/image";
 import Container from "./Container";
@@ -12,6 +13,8 @@ interface BreadcrumbItem {
 interface PageHeaderProps {
   title: React.ReactNode | string;
   subtitle?: string;
+  /** Keyword-led H1. When set, it becomes the page H1 and `title` is shown as a styled subheading. */
+  h1?: string;
   breadcrumbs?: BreadcrumbItem[];
   bgImage?: string;
 }
@@ -24,9 +27,11 @@ interface PageHeaderProps {
 export default function PageHeader({
   title,
   subtitle,
+  h1,
   breadcrumbs = [],
   bgImage,
 }: PageHeaderProps) {
+  const TitleTag = h1 ? "p" : "h1";
   return (
     <section className="bg-brand-dark relative flex h-[50vh] min-h-[400px] w-full items-center justify-center overflow-hidden pt-16 text-white md:h-[60vh] md:min-h-[500px] md:pt-20">
       {/* Background image */}
@@ -54,12 +59,13 @@ export default function PageHeader({
 
       <Container className="relative z-10">
         <div className="flex flex-col items-center text-center">
-          <h1
+          {h1 && <SeoH1>{h1}</SeoH1>}
+          <TitleTag
             style={{ textShadow: "0px 4px 12px rgba(0,0,0,0.9)" }}
             className="font-heading mb-2 px-2 text-center text-xl leading-tight font-bold tracking-wide sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl"
           >
             {title}
-          </h1>
+          </TitleTag>
 
           {subtitle && (
             <p

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
+import SeoH1 from "@/components/common/SeoH1";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import Container from "@/components/common/Container";
@@ -135,13 +136,14 @@ export default function ContactUsPage() {
         </div>
 
         <Container className="relative z-10 mt-12 text-center md:mt-16">
+          <SeoH1>Contact Us &amp; Directions – Al Danah, Abu Dhabi</SeoH1>
           <AnimatedReveal direction="up" delay={100}>
-            <h1
+            <p
               style={{ textShadow: "0px 4px 12px rgba(0, 0, 0, 0.9)" }}
               className="font-heading mx-auto mb-1 max-w-5xl text-center text-2xl leading-tight font-bold text-white sm:mb-2 sm:text-4xl md:text-5xl lg:text-6xl"
             >
               Restore Your Harmony
-            </h1>
+            </p>
             <p
               style={{ textShadow: "0px 2px 8px rgba(0, 0, 0, 0.9)" }}
               className="text-[8px] font-bold tracking-[0.15em] text-white uppercase sm:text-xs md:text-sm lg:text-base"

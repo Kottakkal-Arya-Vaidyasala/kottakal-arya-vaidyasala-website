@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import SeoH1 from "@/components/common/SeoH1";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
@@ -105,10 +106,12 @@ export default function Hero() {
 
       {/* ── Foreground Text Layer ──────────────────── */}
       <Container className="relative z-20 flex h-full flex-col items-center justify-center pt-16 pb-24 text-center">
+        <SeoH1>Ayurvedic Medical Centre in Al Danah, Abu Dhabi</SeoH1>
+
         {/* Title Container with AnimatePresence for smooth transitions */}
         <div className="mb-1 flex w-full items-end justify-center overflow-hidden px-2 sm:mb-2 sm:px-4">
           <AnimatePresence mode="wait">
-            <motion.h1
+            <motion.p
               key={currentImage}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -118,7 +121,7 @@ export default function Hero() {
               className="font-heading px-2 text-center text-xl leading-tight font-bold tracking-wide whitespace-normal text-white sm:text-2xl sm:whitespace-nowrap md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl"
             >
               {carouselData[currentImage].title}
-            </motion.h1>
+            </motion.p>
           </AnimatePresence>
         </div>
 

@@ -256,12 +256,12 @@ export default function Footer() {
             >
               Terms & Conditions
             </Link>
-            <Link
-              href="#"
+            <a
+              href="/sitemap.xml"
               className="hover:text-brand-primary transition-colors"
             >
               Sitemap
-            </Link>
+            </a>
           </div>
         </div>
       </Container>

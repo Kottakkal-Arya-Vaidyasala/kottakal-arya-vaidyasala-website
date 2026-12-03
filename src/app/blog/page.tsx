@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useRef } from "react";
+import SeoH1 from "@/components/common/SeoH1";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import Image from "next/image";
@@ -56,9 +57,10 @@ export default function BlogPage() {
             className="mx-auto"
             style={{ textShadow: "0 4px 20px rgba(0,0,0,0.6)" }}
           >
-            <h1 className="gsap-heading font-heading mb-2 text-3xl font-bold text-white drop-shadow-2xl md:text-4xl lg:text-5xl 2xl:text-6xl">
+            <SeoH1 className="gsap-heading">Ayurveda &amp; Wellness Blog</SeoH1>
+            <p className="gsap-heading font-heading mb-2 text-3xl font-bold text-white drop-shadow-2xl md:text-4xl lg:text-5xl 2xl:text-6xl">
               The Wellness <span className="text-brand-gold">Journal</span>
-            </h1>
+            </p>
             <p className="gsap-heading mx-auto max-w-xl text-base font-light text-gray-100 drop-shadow-xl md:text-lg">
               Explore Ayurvedic living and holistic health.
             </p>

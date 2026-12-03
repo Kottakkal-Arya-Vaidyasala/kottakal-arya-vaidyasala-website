@@ -111,26 +111,26 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
               isCenter ? "text-white" : "text-brand-primary"
             )}
           />
-          <h3
+          <p
             className={cn(
               "relative z-10 mb-4 line-clamp-5 pl-4 text-xs leading-relaxed font-medium italic sm:line-clamp-none sm:text-base",
               isCenter ? "text-white" : "text-brand-dark"
             )}
           >
             "{testimonial.testimonial}"
-          </h3>
+          </p>
         </div>
       </div>
 
       <div>
-        <h4
+        <p
           className={cn(
             "text-sm font-bold",
             isCenter ? "text-brand-gold" : "text-brand-primary"
           )}
         >
           {testimonial.by}
-        </h4>
+        </p>
         <p
           className={cn(
             "text-[10px] sm:text-[11px]",

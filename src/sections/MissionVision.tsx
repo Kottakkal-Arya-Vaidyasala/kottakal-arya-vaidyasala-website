@@ -62,7 +62,7 @@ export default function MissionVision() {
               </h3>
 
               <p className="leading-relaxed font-light text-gray-200">
-                To be the most trusted global sanctuary for traditional
+                To be a trusted global sanctuary for traditional
                 Ayurveda, recognized for our uncompromising commitment to
                 ancient healing sciences. We envision a world where the timeless
                 wisdom of Ayurveda seamlessly integrates into modern lifestyles,

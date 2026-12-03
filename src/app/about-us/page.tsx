@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useRef } from "react";
+import SeoH1 from "@/components/common/SeoH1";
 import Image from "next/image";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -86,13 +87,14 @@ export default function AboutUsPage() {
         <div className="grain-overlay absolute inset-0 opacity-30" />
 
         <Container className="relative z-10 text-center">
+          <SeoH1>About Kottakkal Arya Vaidyasala Ayurvedic Medical Center</SeoH1>
           <AnimatedReveal direction="up" delay={100}>
-            <h1
+            <p
               style={{ textShadow: "0px 4px 12px rgba(0, 0, 0, 0.9)" }}
               className="font-heading mb-3 text-2xl font-bold tracking-wide text-white sm:text-3xl sm:whitespace-nowrap md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl"
             >
               Our <span className="text-brand-gold">Healing</span> Heritage
-            </h1>
+            </p>
           </AnimatedReveal>
           <AnimatedReveal direction="up" delay={200}>
             <p
@@ -244,7 +246,7 @@ export default function AboutUsPage() {
                 </h3>
 
                 <p className="flex-grow leading-relaxed font-light text-gray-100">
-                  To be the most trusted global sanctuary for traditional
+                  To be a trusted global sanctuary for traditional
                   Ayurveda, recognized for our uncompromising commitment to
                   ancient healing sciences. We envision a world where the
                   timeless wisdom of Ayurveda seamlessly integrates into modern

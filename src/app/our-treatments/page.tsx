@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef, useCallback } from "react";
+import SeoH1 from "@/components/common/SeoH1";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import Container from "@/components/common/Container";
@@ -81,6 +82,7 @@ export default function OurTreatmentsPage() {
 
         <Container className="relative z-10 flex h-full w-full flex-col items-center justify-center">
           <div className="w-full max-w-4xl text-center">
+            <SeoH1>Ayurvedic Treatments in Abu Dhabi</SeoH1>
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeTreatment.id}
@@ -93,9 +95,9 @@ export default function OurTreatmentsPage() {
                 <p className="mb-3 text-center text-xs font-semibold tracking-[0.2em] text-white uppercase drop-shadow-md sm:mb-4 sm:text-sm md:text-base">
                   {activeTreatment.subtitle}
                 </p>
-                <h1 className="font-heading mb-8 text-center text-2xl leading-tight font-extrabold tracking-wide text-white drop-shadow-[0_8px_12px_rgba(0,0,0,0.9)] sm:mb-10 sm:text-3xl md:text-4xl lg:text-5xl 2xl:text-6xl">
+                <p className="font-heading mb-8 text-center text-2xl leading-tight font-extrabold tracking-wide text-white drop-shadow-[0_8px_12px_rgba(0,0,0,0.9)] sm:mb-10 sm:text-3xl md:text-4xl lg:text-5xl 2xl:text-6xl">
                   {activeTreatment.title}
-                </h1>
+                </p>
               </motion.div>
             </AnimatePresence>
           </div>

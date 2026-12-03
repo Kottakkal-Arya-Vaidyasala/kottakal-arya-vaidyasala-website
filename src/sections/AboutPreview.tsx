@@ -12,7 +12,7 @@ export default function AboutPreview() {
   const highlights = [
     "Traditional Homeopathic treatments",
     "Therapeutic massages for pain management and spine care",
-    "100% natural, authentic herbal preparations",
+    "Authentic herbal preparations",
     "Expert consultation by seasoned Ayurvedic physicians",
   ];
 
