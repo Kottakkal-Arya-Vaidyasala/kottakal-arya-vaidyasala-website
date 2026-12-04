@@ -77,11 +77,10 @@ export default function WhyChooseUs() {
                 <p>
                   Our treatments are guided by experienced and qualified
                   Ayurvedic doctors and delivered by professionally trained
-                  therapists, following traditional diagnostic methods and
-                  evidence-based practices. We specialize in holistic healing
-                  through authentic therapies, organic herbal medicines, and
-                  customized treatment plans tailored to each patient&apos;s
-                  unique body constitution.
+                  therapists, following traditional diagnostic methods. We
+                  specialize in holistic healing through authentic therapies,
+                  organic herbal medicines, and customized treatment plans
+                  tailored to each patient&apos;s unique body constitution.
                 </p>
                 <p>
                   Trusted by patients across Abu Dhabi, we focus on long-term

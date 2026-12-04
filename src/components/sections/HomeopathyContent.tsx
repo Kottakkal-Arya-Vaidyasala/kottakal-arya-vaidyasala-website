@@ -26,7 +26,7 @@ const homeopathyConditions = [
     description:
       "Homeopathy provides safe, gentle, and highly effective solutions for your child's physical, mental, and emotional health during their crucial development years.",
     longDescription:
-      "Childhood is the ideal time to introduce homeopathy as the immune system is developing naturally. It is well-placed to offer side-effect-free remedies that nurture your child's well-being and build a foundation for lifelong health.",
+      "Childhood is the ideal time to introduce homeopathy as the immune system is developing naturally. It offers gentle, well-tolerated remedies that nurture your child's well-being and build a foundation for lifelong health.",
     benefits: [
       "Safe & gentle for kids",
       "Supports developing immune systems",
@@ -65,7 +65,7 @@ const homeopathyConditions = [
       "Addresses root cause of allergies",
       "Natural relief from sneezing & itching",
       "Personalized for your reaction pattern",
-      "No drowsiness or side effects",
+      "Gentle and well tolerated",
     ],
     duration: "45 – 60 Minutes Consultation",
     iconName: "Wind",
@@ -149,7 +149,7 @@ const homeopathyConditions = [
     benefits: [
       "Regulates menstrual cycles naturally",
       "Significant relief from period pain",
-      "Free from harmful side effects",
+      "Gentle and well tolerated",
       "Does not disrupt natural hormones",
     ],
     duration: "45 – 60 Minutes Consultation",
@@ -159,28 +159,24 @@ const homeopathyConditions = [
 
 const whyHomeopathyPoints = [
   {
-    title: "Holistic Treatment",
-    desc: "Treats the whole person — mind, body, and spirit — not just isolated symptoms.",
+    title: "Holistic & Individualised Treatment",
+    desc: "Treats the person as a whole, supports your body's natural healing process and restores balance. Each remedy is tailored to your physical, emotional and lifestyle needs.",
   },
   {
-    title: "Natural Remedies",
+    title: "Natural Medicines",
     desc: "Derived from natural plant, mineral, and animal sources, highly diluted for safety.",
   },
   {
-    title: "Gentle Approach",
+    title: "Safe and Well Tolerated",
     desc: "Highly diluted remedies, prescribed after a consultation with our doctor.",
   },
   {
     title: "Safe for All Ages",
-    desc: "Suitable for newborns, pregnant women, elderly patients, and everyone in between.",
+    desc: "Suitable for newborns, adults and the elderly, and everyone in between.",
   },
   {
     title: "Addresses Root Cause",
     desc: "Targets the underlying susceptibility rather than suppressing surface symptoms.",
-  },
-  {
-    title: "Evidence-Based",
-    desc: "Growing body of clinical research supports homeopathy's effectiveness across conditions.",
   },
 ];
 
