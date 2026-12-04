@@ -33,10 +33,10 @@ export const siteConfig = {
 
   /** Operating hours */
   hours: {
-    display: "9:00 AM – 11:00 PM",
+    display: "Daily: 8:00 AM – 11:30 PM",
     days: "Monday – Sunday",
-    time: "9:00 AM – 11:00 PM",
-    note: "Friday: 9:00 AM – 11:55 AM, 2:00 PM – 11:00 PM",
+    time: "8:00 AM – 11:30 PM",
+    note: "Open every day, including Friday",
   },
 
   /** Logos & Icons */

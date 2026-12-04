@@ -19,8 +19,7 @@ const siteConfig = {
   name: "Kottakkal Arya Vaidyasala",
   fullName: "Kottakkal Arya Vaidyasala Ayurvedic & Homeopathic Medical Center",
   shortName: "Kottakkal Ayurveda Abu Dhabi",
-  tagline:
-    "Authentic Kerala Ayurveda & Homeopathy in Al Danah, Abu Dhabi",
+  tagline: "Authentic Kerala Ayurveda & Homeopathy in Al Danah, Abu Dhabi",
 
   /**
    * Meta description — 155 chars, keyword-rich, global audience in Abu Dhabi/UAE targeted.
@@ -49,8 +48,7 @@ const siteConfig = {
     addressCountry: "AE",
   },
 
-  hours: "Mo-Su 09:00-21:00",
-
+  hours: "Mo-Su 08:00-23:30",
 };
 
 /**
@@ -75,7 +73,6 @@ export const defaultMetadata: Metadata = {
     shortcut: "/favicon.png",
     apple: "/favicon.png",
   },
-
 
   /**
    * Open Graph — Controls the preview card on WhatsApp, Facebook,
@@ -193,8 +190,8 @@ export const localBusinessSchema = {
         "Saturday",
         "Sunday",
       ],
-      opens: "09:00",
-      closes: "21:00",
+      opens: "08:00",
+      closes: "23:30",
     },
   ],
   medicalSpecialty: ["Ayurvedic", "Homeopathic", "Traditional Medicine"],
@@ -239,7 +236,6 @@ export const localBusinessSchema = {
     "Chronic Pain Management",
   ],
 };
-
 
 /**
  * Per-page metadata: unique title, description, self-referencing

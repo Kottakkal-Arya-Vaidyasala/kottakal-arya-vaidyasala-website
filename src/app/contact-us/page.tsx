@@ -223,8 +223,7 @@ export default function ContactUsPage() {
                         Clinic Timings
                       </h4>
                       <div className="text-sm leading-relaxed text-gray-600 md:text-base">
-                        <p>Sat - Thu: 9:00 AM – 11:00 PM</p>
-                        <p>Fri: 9:00 AM – 11:55 AM, 2:00 PM – 11:00 PM</p>
+                        <p>Open daily: 8:00 AM – 11:30 PM</p>
                       </div>
                     </div>
                   </div>

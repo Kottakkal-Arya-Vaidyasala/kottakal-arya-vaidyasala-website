@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import Container from "@/components/common/Container";
 import { Calendar, Clock, ArrowLeft } from "lucide-react";
 import { blogPosts } from "@/data/blog";
+import BlogBlocks from "@/components/blog/BlogBlocks";
 import { pageMetadata } from "../../metadata";
 
 export async function generateMetadata({
@@ -104,7 +105,9 @@ export default async function BlogPostPage({
               </div>
               <div>
                 <p className="text-brand-dark font-bold">{post.author}</p>
-                <p className="text-sm text-gray-500">Ayurveda &amp; Homeopathy, Al Danah, Abu Dhabi</p>
+                <p className="text-sm text-gray-500">
+                  Ayurveda &amp; Homeopathy, Al Danah, Abu Dhabi
+                </p>
               </div>
             </div>
 
@@ -113,20 +116,24 @@ export default async function BlogPostPage({
                 {post.excerpt}
               </p>
 
-              {/* Splitting content by paragraphs for better formatting */}
-              {post.content.split(/\d\./).map((paragraph, idx) => {
-                if (!paragraph.trim()) return null;
-                return (
-                  <p key={idx} className="mb-6">
-                    {idx > 0 && (
-                      <strong className="text-brand-primary mr-2">
-                        {idx}.
-                      </strong>
-                    )}
-                    {paragraph.trim()}
-                  </p>
-                );
-              })}
+              {/* Structured posts render their blocks; older posts keep the plain-text renderer */}
+              {post.blocks ? (
+                <BlogBlocks blocks={post.blocks} />
+              ) : (
+                post.content.split(/\d\./).map((paragraph, idx) => {
+                  if (!paragraph.trim()) return null;
+                  return (
+                    <p key={idx} className="mb-6">
+                      {idx > 0 && (
+                        <strong className="text-brand-primary mr-2">
+                          {idx}.
+                        </strong>
+                      )}
+                      {paragraph.trim()}
+                    </p>
+                  );
+                })
+              )}
             </div>
           </div>
         </Container>
