@@ -6,6 +6,12 @@ import Container from "@/components/common/Container";
 import { Calendar, Clock, ArrowLeft } from "lucide-react";
 import { blogPosts } from "@/data/blog";
 import BlogBlocks from "@/components/blog/BlogBlocks";
+import JsonLd from "@/components/common/JsonLd";
+import {
+  blogPostingSchema,
+  breadcrumbSchema,
+  faqPageSchema,
+} from "../../schema";
 import { pageMetadata } from "../../metadata";
 
 export async function generateMetadata({
@@ -57,6 +63,25 @@ export default async function BlogPostPage({
 
   return (
     <main className="bg-brand-cream flex min-h-screen flex-col overflow-hidden">
+      <JsonLd data={blogPostingSchema(post)} />
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Blog", path: "/blog" },
+          { name: post.title, path: `/blog/${post.slug}` },
+        ])}
+      />
+      {post.blocks
+        ?.filter((b) => b.type === "faq")
+        .map((b, i) =>
+          b.type === "faq" ? (
+            <JsonLd
+              key={i}
+              data={faqPageSchema(
+                b.items.map((f) => ({ question: f.q, answer: f.a }))
+              )}
+            />
+          ) : null
+        )}
       {/* ── Hero Image ────────────────────────────── */}
       <section className="relative h-[50vh] min-h-[400px] w-full">
         <Image

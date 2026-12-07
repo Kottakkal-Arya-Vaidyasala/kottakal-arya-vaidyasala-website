@@ -1,4 +1,6 @@
 import { pageMetadata } from "../metadata";
+import JsonLd from "@/components/common/JsonLd";
+import { breadcrumbSchema } from "../schema";
 
 export const metadata = pageMetadata({
   title: "About Us | Kottakkal Arya Vaidyasala Abu Dhabi",
@@ -8,5 +10,12 @@ export const metadata = pageMetadata({
 });
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <JsonLd
+        data={breadcrumbSchema([{ name: "About Us", path: "/about-us" }])}
+      />
+      {children}
+    </>
+  );
 }

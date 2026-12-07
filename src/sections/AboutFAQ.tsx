@@ -1,12 +1,14 @@
 "use client";
 
 import React, { useState, useRef } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import Container from "@/components/common/Container";
 import { Plus, Minus } from "lucide-react";
+import JsonLd from "@/components/common/JsonLd";
+import { faqPageSchema } from "@/app/schema";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -86,6 +88,7 @@ export default function AboutFAQ() {
       ref={sectionRef}
       className="border-brand-primary/10 relative overflow-hidden border-t bg-white py-20 md:py-32"
     >
+      <JsonLd data={faqPageSchema(faqs)} />
       {/* Background accents */}
       <div className="bg-brand-primary/5 pointer-events-none absolute top-0 right-0 h-[400px] w-[400px] translate-x-1/3 -translate-y-1/2 rounded-full blur-[100px] filter md:h-[600px] md:w-[600px] md:blur-[150px]" />
       <div className="bg-brand-sage/20 pointer-events-none absolute bottom-0 left-0 h-[300px] w-[300px] -translate-x-1/2 translate-y-1/3 rounded-full blur-[80px] filter md:h-[400px] md:w-[400px] md:blur-[120px]" />
@@ -138,24 +141,25 @@ export default function AboutFAQ() {
                       )}
                     </div>
                   </button>
-
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{
-                          duration: 0.4,
-                          ease: [0.04, 0.62, 0.23, 0.98],
-                        }}
-                      >
-                        <div className="px-5 pt-0 pb-6 text-sm leading-relaxed font-light text-gray-600 sm:px-6 sm:pb-7 sm:text-base md:px-8 md:pb-8 md:leading-loose">
-                          {faq.answer}
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
+                  {/* Always rendered (collapsed with height 0) so every answer is in the page HTML for Google */}
+                  <motion.div
+                    initial={false}
+                    animate={
+                      isOpen
+                        ? { height: "auto", opacity: 1 }
+                        : { height: 0, opacity: 0 }
+                    }
+                    transition={{
+                      duration: 0.4,
+                      ease: [0.04, 0.62, 0.23, 0.98],
+                    }}
+                    className="overflow-hidden"
+                    aria-hidden={!isOpen}
+                  >
+                    <div className="px-5 pt-0 pb-6 text-sm leading-relaxed font-light text-gray-600 sm:px-6 sm:pb-7 sm:text-base md:px-8 md:pb-8 md:leading-loose">
+                      {faq.answer}
+                    </div>
+                  </motion.div>
                 </div>
               );
             })}

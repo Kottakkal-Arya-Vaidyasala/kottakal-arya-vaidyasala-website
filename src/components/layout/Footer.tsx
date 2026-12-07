@@ -245,13 +245,13 @@ export default function Footer() {
           </p>
           <div className="flex flex-wrap justify-center gap-6 text-base font-medium text-black">
             <Link
-              href="#"
+              href="/privacy-policy"
               className="hover:text-brand-primary transition-colors"
             >
               Privacy Policy
             </Link>
             <Link
-              href="#"
+              href="/terms"
               className="hover:text-brand-primary transition-colors"
             >
               Terms & Conditions

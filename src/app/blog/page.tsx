@@ -2,6 +2,8 @@
 
 import React, { useRef } from "react";
 import SeoH1 from "@/components/common/SeoH1";
+import JsonLd from "@/components/common/JsonLd";
+import { breadcrumbSchema } from "../schema";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import Image from "next/image";
@@ -38,6 +40,7 @@ export default function BlogPage() {
 
   return (
     <main className="bg-brand-cream flex min-h-screen flex-col overflow-hidden">
+      <JsonLd data={breadcrumbSchema([{ name: "Blog", path: "/blog" }])} />
       {/* ── Header ────────────────────────────────── */}
       <section className="relative flex h-[60vh] min-h-[500px] w-full items-center justify-center overflow-hidden bg-black text-white">
         <Image

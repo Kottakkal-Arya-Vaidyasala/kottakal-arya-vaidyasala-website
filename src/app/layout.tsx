@@ -6,7 +6,7 @@ import Footer from "@/components/layout/Footer";
 import { Toaster } from "@/components/ui/sonner";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
 
-import { defaultMetadata, localBusinessSchema } from "./metadata";
+import { defaultMetadata } from "./metadata";
 
 /** Google Tag Manager container (managed by the SEO team). All Google tags go through GTM — do not add gtag/GA separately. */
 const GTM_ID = "GTM-T9VH483Z";
@@ -67,12 +67,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             style={{ display: "none", visibility: "hidden" }}
           />
         </noscript>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(localBusinessSchema),
-          }}
-        />
         {/* Responsive Sticky Header Navigation */}
         <Navbar />
 

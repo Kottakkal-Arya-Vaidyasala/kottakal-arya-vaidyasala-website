@@ -7,6 +7,8 @@ import FeaturedTreatments from "@/sections/FeaturedTreatments";
 import TestimonialsPreview from "@/sections/TestimonialsPreview";
 import ContactCTA from "@/sections/ContactCTA";
 import { pageMetadata } from "./metadata";
+import JsonLd from "@/components/common/JsonLd";
+import { clinicSchema } from "./schema";
 
 export const metadata = pageMetadata({
   title: "Kottakkal Ayurveda Abu Dhabi | Arya Vaidyasala, Al Danah",
@@ -25,6 +27,7 @@ export const metadata = pageMetadata({
 export default function Home() {
   return (
     <>
+      <JsonLd data={clinicSchema} />
       {/* 1. Cinematic Hero — Full viewport with editorial typography */}
       <Hero />
 
