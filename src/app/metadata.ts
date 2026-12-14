@@ -68,6 +68,11 @@ export const defaultMetadata: Metadata = {
 
   metadataBase: new URL(BASE_URL),
 
+  /** Google Search Console ownership (URL-prefix property, clinic Gmail). Do not remove. */
+  verification: {
+    google: "M46aJhxnW747N7Qp4QPfaHTt23Z8JiEq2IZjDUKn-yA",
+  },
+
   icons: {
     icon: [{ url: "/favicon.png", sizes: "any", type: "image/png" }],
     shortcut: "/favicon.png",
